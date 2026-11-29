@@ -1,0 +1,25 @@
+name: Sync TPECKA180 publications
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publication-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refresh DEV and Hashnode publications
+        env:
+          SITE_SYNC_TOKEN: ${{ secrets.TPECKA180_SITE_SYNC_TOKEN }}
+        run: |
+          response="$(curl --fail --silent --show-error --max-time 90 \
+            -X POST 'https://tpecka180.branchingdragonfly2.chatgpt.site/api/sync' \
+            -H "Authorization: Bearer ${SITE_SYNC_TOKEN}" \
+            -H 'Accept: application/json')"
+          printf '%s\n' "$response"
+          printf '%s' "$response" | jq -e '(.skipped == true) or (.dev.status == "updated" and .hashnode.status == "updated")'
