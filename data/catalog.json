@@ -1,0 +1,314 @@
+{
+  "checkedAt": "2026-12-01",
+  "profiles": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "handle": "@TPECKA180",
+      "category": "development",
+      "language": "English, Russian",
+      "url": "https://github.com/TPECKA180",
+      "verified": true,
+      "description": "Source code, releases and project issue trackers."
+    },
+    {
+      "id": "gitflic",
+      "name": "GitFlic",
+      "handle": "tpecka180 / Living Planet",
+      "category": "development",
+      "language": "Russian",
+      "url": "https://gitflic.ru/project/tpecka180/living-planet",
+      "verified": true,
+      "description": "A public mirror of the Living Planet project."
+    },
+    {
+      "id": "dev",
+      "name": "DEV Community",
+      "handle": "@tpecka180",
+      "category": "writing",
+      "language": "English",
+      "url": "https://dev.to/tpecka180",
+      "feed": "https://dev.to/api/articles?username=tpecka180&per_page=100",
+      "verified": true,
+      "description": "Development notes and technical articles."
+    },
+    {
+      "id": "hashnode",
+      "name": "Hashnode",
+      "handle": "@tpecka180",
+      "category": "writing",
+      "language": "English",
+      "url": "https://tpecka180.hashnode.dev/",
+      "feed": "https://tpecka180.hashnode.dev/rss.xml",
+      "verified": true,
+      "description": "A second publication platform; article copies are grouped with their DEV originals."
+    },
+    {
+      "id": "website",
+      "name": "TPECKA180 Official Website",
+      "handle": "TPECKA180",
+      "category": "sites",
+      "language": "10 languages",
+      "url": "https://tpecka180.branchingdragonfly2.chatgpt.site/",
+      "verified": true,
+      "description": "The developer's central public project and publication hub."
+    },
+    {
+      "id": "living-en",
+      "name": "Living Planet — International",
+      "handle": "Living Planet",
+      "category": "sites",
+      "language": "English and other locales",
+      "url": "https://tpecka180.github.io/living-planet/en/",
+      "verified": true,
+      "description": "The dedicated international project website."
+    },
+    {
+      "id": "living-ru",
+      "name": "Living Planet — Русский",
+      "handle": "Живая планета",
+      "category": "sites",
+      "language": "Russian",
+      "url": "https://tpecka180.github.io/living-planet/ru/",
+      "verified": true,
+      "description": "The dedicated Russian project website."
+    },
+    {
+      "id": "observatory",
+      "name": "Living Planet Global Observatory",
+      "handle": "Global Observatory",
+      "category": "sites",
+      "language": "English",
+      "url": "https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
+      "verified": true,
+      "description": "A separate public observatory for the Living Planet simulation."
+    }
+  ],
+  "projects": [
+    {
+      "id": "living-planet",
+      "name": "Living Planet",
+      "subtitle": "Living Planet AI Simulation",
+      "category": "AI simulation",
+      "status": "Active development",
+      "version": "8.5.4",
+      "repos": 1,
+      "stars": 8,
+      "forks": 0,
+      "url": "https://github.com/TPECKA180/living-planet",
+      "release": "https://github.com/TPECKA180/living-planet/releases/latest",
+      "site": "https://tpecka180.github.io/living-planet/en/",
+      "observatory": "https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
+      "description": "A strategy simulation in which local language models propose decisions for independent states. The simulation validates actions against resources, ownership, technology and routes before applying consequences. It is an experimental software project, not a claim that autonomous AI has solved real-world governance.",
+      "technologies": [
+        "Python",
+        "Pygame",
+        "SQLite",
+        "Local LLMs"
+      ]
+    },
+    {
+      "id": "gpu-shield",
+      "name": "GPU Shield",
+      "subtitle": "Windows GPU temperature guard",
+      "category": "System utility",
+      "status": "Public release",
+      "version": "1.1.0",
+      "repos": 1,
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/TPECKA180/gpu-shield",
+      "release": "https://github.com/TPECKA180/gpu-shield/releases/latest",
+      "description": "A Windows tray utility that reads NVIDIA GPU core temperature through nvidia-smi and can trigger a configured shutdown threshold. It does not read hotspot or memory temperatures, and it is not a substitute for hardware protections.",
+      "technologies": [
+        "Python",
+        "Windows 11 x64",
+        "NVIDIA nvidia-smi"
+      ]
+    },
+    {
+      "id": "tziper180",
+      "name": "TZIPER180",
+      "subtitle": "Experimental adaptive file archiver",
+      "category": "Compression research",
+      "status": "Publicly described; no public repository found",
+      "version": "Article describes v0.4.8 in development",
+      "repos": 0,
+      "stars": null,
+      "forks": null,
+      "url": null,
+      "description": "An experimental archiver exploring adaptive codec selection and CPU/GPU cooperation. The current public descriptions report early and in-progress results; they do not establish broad superiority over 7-Zip. No public source repository was found during this check.",
+      "technologies": [
+        "CPU/GPU experiments",
+        "Zstandard",
+        "LZ4",
+        "LZMA2",
+        "DirectCompute"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "living-planet-intro",
+      "title": "Living Planet — An Autonomous AI Civilization Simulator Powered by Local LLMs (TPECKA180)",
+      "date": "2026-11-27",
+      "language": "en",
+      "topics": [
+        "AI",
+        "simulation",
+        "local models"
+      ],
+      "project": "living-planet",
+      "summary": "An introduction to the design of Living Planet: local language models propose strategies for states, while the simulation engine validates decisions and tracks consequences. It explains the project’s local-first premise and separates the working simulator from ideas that remain future plans.",
+      "dev": "https://dev.to/tpecka180/living-planet-an-autonomous-ai-civilization-simulator-powered-by-local-llms-tpecka180-2lco",
+      "hashnode": "https://tpecka180.hashnode.dev/living-planet-building-a-world-where-ai-agents-govern-entire-civilizations"
+    },
+    {
+      "id": "living-planet-learning",
+      "title": "Living Planet 9.0: Can Autonomous AI Civilizations Learn From Their Own Decisions? — TPECKA180",
+      "date": "2026-11-28",
+      "language": "en",
+      "topics": [
+        "AI",
+        "learning",
+        "simulation"
+      ],
+      "project": "living-planet",
+      "summary": "Describes self-learning as a planned Living Planet 9.0 milestone, not an implemented feature. The article discusses the gap between prompt-driven behavior and parameter updates, and the need to validate any future learning against held-out scenarios.",
+      "dev": "https://dev.to/tpecka180/living-planet-90-can-autonomous-ai-civilizations-learn-from-their-own-decisions-tpecka180-pp1",
+      "hashnode": "https://tpecka180.hashnode.dev/living-planet-9-0-can-autonomous-ai-civilizations-learn-from-their-own-decisions-tpecka180"
+    },
+    {
+      "id": "tziper-intro",
+      "title": "Building TZIPER180: My Experiment in Adaptive File Compression — TPECKA180",
+      "date": "2026-11-28",
+      "language": "en",
+      "topics": [
+        "compression",
+        "algorithms"
+      ],
+      "project": "tziper180",
+      "summary": "Introduces an early experimental archiver and its adaptive codec-selection idea. The author reports preliminary synthetic measurements alongside clear limitations, emphasizing that the results do not establish general superiority over mature tools.",
+      "dev": "https://dev.to/tpecka180/building-tziper180-my-experiment-in-adaptive-file-compression-tpecka180-2i3p",
+      "hashnode": "https://tpecka180.hashnode.dev/building-tziper180-my-experiment-in-adaptive-file-compression-tpecka180"
+    },
+    {
+      "id": "observatory-build",
+      "title": "Building a Live Observatory for an AI Civilization Simulator Was Harder Than I Expected — TPECKA180",
+      "date": "2026-11-28",
+      "language": "en",
+      "topics": [
+        "web",
+        "telemetry",
+        "simulation"
+      ],
+      "project": "living-planet",
+      "summary": "Explains the engineering trade-offs of publishing simulation telemetry while keeping the game independent of the website and network. It covers offline operation, bounded data exchange and the difference between a live observatory and the local simulation itself.",
+      "dev": "https://dev.to/tpecka180/building-a-live-observatory-for-an-ai-civilization-simulator-was-harder-than-i-expected-tpecka180-3m68",
+      "hashnode": "https://tpecka180.hashnode.dev/building-a-live-observatory-for-an-ai-civilization-simulator-was-harder-than-i-expected-tpecka180"
+    },
+    {
+      "id": "tziper-hybrid",
+      "title": "TZIPER180: Building a Hybrid CPU-GPU Compression Engine — TPECKA180 (ТРЕСКА180)",
+      "date": "2026-11-28",
+      "language": "en",
+      "topics": [
+        "CPU/GPU",
+        "compression",
+        "performance"
+      ],
+      "project": "tziper180",
+      "summary": "A development report on the experimental HYBRID mode in TZIPER180 0.4.8. It describes file-level CPU and GPU work, codec selection, integrity checks and the extra costs of transfers. Benchmarks are explicitly preliminary, not a general performance claim.",
+      "dev": "https://dev.to/tpecka180/tziper180-building-a-hybrid-cpu-gpu-compression-engine-tpecka180-trieska180-2000",
+      "hashnode": "https://tpecka180.hashnode.dev/tziper180-building-a-hybrid-cpu-gpu-compression-engine-tpecka180-180"
+    },
+    {
+      "id": "living-localization",
+      "title": "Bringing Living Planet to 10 Languages with GitHub Pages — TPECKA180 (ТРЕСКА180)",
+      "date": "2026-11-29",
+      "language": "en",
+      "topics": [
+        "localization",
+        "GitHub Pages",
+        "game development"
+      ],
+      "project": "living-planet",
+      "summary": "A practical account of expanding the dedicated Living Planet website across languages, including static routes and translation maintenance. It is a project update rather than evidence that every feature or article is translated equally everywhere.",
+      "dev": "https://dev.to/tpecka180/bringing-living-planet-to-10-languages-with-github-pages-tpecka180-trieska180-46l0",
+      "hashnode": "https://tpecka180.hashnode.dev/bringing-living-planet-to-10-languages-with-github-pages-tpecka180-180"
+    },
+    {
+      "id": "living-agents",
+      "title": "Can AI Agents Lie, Betray, and Exploit Each Other? Inside Living Planet — TPECKA180 (ТРЕСКА180)",
+      "date": "2026-11-29",
+      "language": "en",
+      "topics": [
+        "AI agents",
+        "diplomacy",
+        "simulation"
+      ],
+      "project": "living-planet",
+      "summary": "Explores strategic deception and conflicting incentives as questions for the Living Planet simulation. It frames agent behavior as an experimental scenario and distinguishes observed simulation outcomes from claims about real-world AI intent.",
+      "dev": "https://dev.to/tpecka180/can-ai-agents-lie-betray-and-exploit-each-other-inside-living-planet-tpecka180-trieska180-hlo",
+      "hashnode": "https://tpecka180.hashnode.dev/can-ai-agents-lie-betray-and-exploit-each-other-inside-living-planet-tpecka180-180"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-30",
+      "kind": "project",
+      "project": "Living Planet",
+      "title": "The public Living Planet repository was created",
+      "source": "https://github.com/TPECKA180/living-planet"
+    },
+    {
+      "date": "2026-10-30",
+      "kind": "release",
+      "project": "Living Planet",
+      "title": "Living Planet 7.0.0 was published",
+      "source": "https://github.com/TPECKA180/living-planet/releases/tag/v7.0.0"
+    },
+    {
+      "date": "2026-11-01",
+      "kind": "project",
+      "project": "GPU Shield",
+      "title": "The public GPU Shield repository and v1.1.0 release appeared",
+      "source": "https://github.com/TPECKA180/gpu-shield/releases/tag/v1.1.0"
+    },
+    {
+      "date": "2026-11-07",
+      "kind": "release",
+      "project": "Living Planet",
+      "title": "Living Planet 8.0.0 marked a modular-interface milestone",
+      "source": "https://github.com/TPECKA180/living-planet/releases/tag/v8.0.0"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "publication",
+      "project": "TPECKA180",
+      "title": "The DEV and Hashnode publication feeds became publicly verifiable",
+      "source": "https://dev.to/tpecka180"
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "publication",
+      "project": "TZIPER180",
+      "title": "Public development notes described adaptive compression and CPU/GPU experiments",
+      "source": "https://dev.to/tpecka180"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "publication",
+      "project": "Living Planet",
+      "title": "Articles documented ten-language site work and agent strategy experiments",
+      "source": "https://dev.to/tpecka180"
+    }
+  ],
+  "mentions": [],
+  "sources": {
+    "github": "https://api.github.com/users/TPECKA180/repos?per_page=100&sort=updated",
+    "dev": "https://dev.to/api/articles?username=tpecka180&per_page=100",
+    "hashnode": "https://tpecka180.hashnode.dev/rss.xml",
+    "note": "The hosted Worker refreshes public GitHub counts hourly and DEV/Hashnode feeds on traffic at most every 15 minutes; previous data is preserved on source failures."
+  }
+}

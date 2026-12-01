@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-29",
+  "sourceNote": "The author supplied these links. Dzen returned an interstitial page during this check, so titles and dates are not independently available for the first two items.",
+  "items": [
+    {"id":"dzen-awwxvzpxbldcjkco","url":"https://dzen.ru/a/awwXvZpXBldCJkCo","title":null,"summary":null,"date":null,"language":"ru","project":"unverified","providedByAuthor":true,"metadataVerified":false},
+    {"id":"dzen-awwxgh0rxwq6ac65","url":"https://dzen.ru/a/awwxgH0rxwq6aC65","title":null,"summary":null,"date":null,"language":"ru","project":"unverified","providedByAuthor":true,"metadataVerified":false},
+    {"id":"dzen-living-planet-memory","url":"https://dzen.ru/a/awxc1q5mWU7JnTxn","title":"Как нейросети запоминают историю целой цивилизации? Living Planet — TPECKA180 (ТРЕСКА180)","summary":"Публикация посвящена памяти искусственного интеллекта в Living Planet. Сведения о теме и заголовке предоставлены автором; полный текст при проверке не удалось получить.","date":null,"language":"ru","project":"living-planet","topics":["искусственный интеллект","память","симуляция цивилизации"],"providedByAuthor":true,"metadataVerified":false,
+      "translations": {
+        "en":{"title":"How Does AI Remember the History of an Entire Civilization? Living Planet — TPECKA180","summary":"An author-supplied Dzen publication about artificial intelligence memory in Living Planet. The title and topic were provided by the author; the full article text was not available during this check."},
+        "ru":{"title":"Как нейросети запоминают историю целой цивилизации? Living Planet — TPECKA180 (ТРЕСКА180)","summary":"Публикация посвящена памяти искусственного интеллекта в Living Planet. Сведения о теме и заголовке предоставлены автором; полный текст при проверке не удалось получить."},
+        "es":{"title":"¿Cómo recuerda una IA la historia de toda una civilización? Living Planet — TPECKA180","summary":"Publicación de Dzen proporcionada por el autor sobre la memoria de la inteligencia artificial en Living Planet. El título y el tema proceden del autor; el texto completo no estuvo disponible durante esta comprobación."},
+        "de":{"title":"Wie erinnert sich eine KI an die Geschichte einer ganzen Zivilisation? Living Planet — TPECKA180","summary":"Ein vom Autor angegebener Dzen-Beitrag über das Gedächtnis künstlicher Intelligenz in Living Planet. Titel und Thema stammen vom Autor; der vollständige Artikeltext war bei dieser Prüfung nicht abrufbar."},
+        "fr":{"title":"Comment une IA se souvient-elle de l’histoire d’une civilisation entière ? Living Planet — TPECKA180","summary":"Publication Dzen fournie par l’auteur au sujet de la mémoire de l’intelligence artificielle dans Living Planet. Le titre et le thème viennent de l’auteur ; le texte intégral n’était pas accessible lors de cette vérification."},
+        "pt-BR":{"title":"Como uma IA se lembra da história de uma civilização inteira? Living Planet — TPECKA180","summary":"Publicação do Dzen informada pelo autor sobre a memória da inteligência artificial em Living Planet. O título e o tema foram fornecidos pelo autor; o texto completo não estava disponível nesta verificação."},
+        "zh-CN":{"title":"人工智能如何记住整个文明的历史？Living Planet — TPECKA180","summary":"作者提供的 Dzen 文章，主题是 Living Planet 中的人工智能记忆。标题和主题由作者提供；本次核查无法获取文章全文。"},
+        "ja":{"title":"AIは文明全体の歴史をどのように記憶するのか？Living Planet — TPECKA180","summary":"Living Planetにおける人工知能の記憶を扱う、著者提供のDzen記事です。タイトルとテーマは著者から提供され、確認時に本文全体は取得できませんでした。"},
+        "ko":{"title":"AI는 한 문명 전체의 역사를 어떻게 기억할까? Living Planet — TPECKA180","summary":"Living Planet의 인공지능 기억을 다루는 저자 제공 Dzen 게시물입니다. 제목과 주제는 저자가 제공했으며 확인 당시 전체 본문은 가져올 수 없었습니다."},
+        "it":{"title":"Come fa un’IA a ricordare la storia di un’intera civiltà? Living Planet — TPECKA180","summary":"Pubblicazione Dzen fornita dall’autore sulla memoria dell’intelligenza artificiale in Living Planet. Titolo e argomento sono stati forniti dall’autore; il testo integrale non era disponibile durante questa verifica."}
+      }
+    }
+  ]
+}

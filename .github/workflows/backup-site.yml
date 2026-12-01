@@ -1,0 +1,42 @@
+name: Archive website snapshot
+
+on:
+  schedule:
+    - cron: "11 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tpecka180-site-backup
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    env:
+      SITE_BASE_URL: https://tpecka180.github.io/TPECKA180
+      SITE_PATH_PREFIX: /TPECKA180
+      SITE_GOOGLE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+      SITE_YANDEX_VERIFICATION: ${{ vars.YANDEX_SITE_VERIFICATION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node build-site.mjs
+      - run: node build-v3.mjs
+      - run: node scripts/prepare-pages.mjs
+      - run: node validate-site.mjs
+      - run: node scripts/test-pages-output.mjs
+      - name: Bundle the static website
+        run: tar -czf tpecka180-pages-site.tar.gz -C dist .
+      - name: Save versioned backup to GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="website-backup-$(date -u +'%Y%m%d-%H%M')-${GITHUB_RUN_ID}"
+          gh release create "$tag" tpecka180-pages-site.tar.gz \
+            --title "Website snapshot $(date -u +'%Y-%m-%d %H:%M UTC')" \
+            --notes "Validated static snapshot generated from this repository's committed source and public data."
