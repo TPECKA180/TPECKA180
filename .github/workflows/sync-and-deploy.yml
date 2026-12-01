@@ -96,7 +96,12 @@ jobs:
       - name: Verify published homepage
         env:
           PAGE_URL: https://tpecka180.github.io/TPECKA180/
-        run: node -e "fetch(process.env.PAGE_URL).then(async r=>{const t=await r.text();if(!r.ok||!t.includes('TPECKA180')||!t.includes('canonical'))throw Error('Live homepage verification failed: '+r.status);console.log('Live homepage returned HTTP '+r.status)})"
+        run: |
+          node -e "fetch(process.env.PAGE_URL).then(async r => {
+            const t = await r.text();
+            if (!r.ok || !t.includes('TPECKA180') || !t.includes('canonical')) throw new Error('Live homepage verification failed: ' + r.status);
+            console.log('Live homepage returned HTTP ' + r.status);
+          })"
       - name: Notify IndexNow about localized entry pages
         continue-on-error: true
         run: node scripts/notify-indexnow.mjs
