@@ -11,7 +11,7 @@
 | Project stars/releases | GitHub public API updater; last successful data remains if API fails | Fixture and scheduled workflow |
 | Dzen links | Existing author-provided links and summaries retained; automatic discovery not enabled because no supported public author-feed/API was confirmed | Manual link presence and limitation documented |
 | Sitemap/canonical/hreflang/schema | Static metadata emitted during generation | HTML validator |
-| Server-side refresh-on-traffic from ChatGPT hosting | Replaced by hourly scheduled GitHub Actions rebuild; no always-on server | Workflow configuration |
+| Server-side refresh-on-traffic from ChatGPT hosting | Replaced by GitHub Actions rebuild every 30 minutes; no always-on server | Workflow configuration |
 | Existing ChatGPT Site verification tags | Kept only on ChatGPT Site; mirror requires new domain-specific values | Deliberately absent unless configured |
 
 The imported publication catalogue remains a compact link index by the owner's earlier instruction; it does not generate a separate detail page for each imported story. RSS payloads contain the original source link and opening description.

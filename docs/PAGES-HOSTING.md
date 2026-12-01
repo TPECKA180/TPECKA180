@@ -8,7 +8,7 @@ Because this is a project site, all local root paths and canonical links include
 
 ## Automatic updates
 
-- DEV and Hashnode: hourly at minute 17 UTC, plus a manual run.
+- DEV and Hashnode: every 30 minutes, plus a manual run.
 - Public GitHub project metrics and releases: daily at 06:43 UTC, plus manual runs.
 - Site source changes: build and publish after a push to `main`.
 - All generated output is validated before deployment. Failed source requests leave saved data intact. Imported DEV/Hashnode articles are static HTML cards with title, opening description and original platform links; the mirror does not create one local detail page per imported post. It retains at most 200 imported stories after both feeds were fetched successfully.
