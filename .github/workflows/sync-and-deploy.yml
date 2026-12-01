@@ -1,13 +1,13 @@
 name: Sync public data and publish Pages
 
-on:
+'on':
   push:
     branches: [main]
     paths-ignore: ["dist/**"]
   schedule:
     - cron: "17 * * * *"
     - cron: "43 6 * * *"
-  workflow_dispatch:
+  workflow_dispatch: {}
 
 permissions:
   contents: write
