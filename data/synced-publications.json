@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "when-geography-becomes-an-ai-problem-naval-warfare-in-living-pla-20261202",
+      "title": "When Geography Becomes an AI Problem: Naval Warfare in Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
+      "summary": "TPECKA180 explores naval warfare, military logistics, island invasions and autonomous AI decision-making in Living Planet AI Simulation.",
+      "date": "2026-12-02T16:35:29.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "living-planet",
+      "topics": [
+        "Artificial Intelligence",
+        "Game Development",
+        "llm",
+        "simulation",
+        "#Game Design"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/when-geography-becomes-an-ai-problem-naval-warfare-in-living-planet-ai-simulation-tpecka180-180",
+      "devUrl": null,
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/when-geography-becomes-an-ai-problem-naval-warfare-in-living-planet-ai-simulation-tpecka180-180"
+    },
+    {
       "id": "i-built-a-270-page-10-language-website-on-github-pages-for-0-20261202",
       "title": "I Built a 270-Page, 10-Language Website on GitHub Pages for $0 — TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on projects including Living Planet AI...",
@@ -97,5 +117,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-02T15:42:55.190Z"
+  "checkedAt": "2026-12-02T18:41:11.892Z"
 }
