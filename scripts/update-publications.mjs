@@ -8,6 +8,7 @@ const STORE = path.join(ROOT, 'data/synced-publications.json');
 const CATALOG = path.join(ROOT, 'data/catalog.json');
 const BASE_URL = (process.env.SITE_BASE_URL || 'https://tpecka180.github.io').replace(/\/+$/, '');
 const MAX_IMPORTED = 200;
+const MAX_SUMMARY = 320;
 const USER_AGENT = 'TPECKA180-Publication-Sync/4.0 (+https://github.com/TPECKA180/TPECKA180)';
 const SOURCE_HEADERS = { 'user-agent': USER_AGENT, accept: 'application/json, application/rss+xml, application/xml, text/xml;q=0.9' };
 
@@ -22,6 +23,13 @@ export function textOnly(value = '') {
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
     .replace(/\s+/g, ' ').trim();
+}
+
+function summaryExcerpt(value = '') {
+  const summary = textOnly(value);
+  if (summary.length <= MAX_SUMMARY) return summary;
+  const clipped = summary.slice(0, MAX_SUMMARY - 1).replace(/\s+\S*$/, '').trimEnd();
+  return `${clipped || summary.slice(0, MAX_SUMMARY - 1)}…`;
 }
 
 export function normalizeTitle(value = '') {
@@ -82,7 +90,7 @@ export function parseRss(xml, source) {
     const title = textOnly(decodeXml(parseTag(block, 'title')));
     const url = textOnly(decodeXml(parseTag(block, 'link')));
     const description = decodeXml(parseTag(block, 'description') || parseTag(block, 'content:encoded'));
-    const summary = textOnly(description).slice(0, 1000);
+    const summary = summaryExcerpt(description);
     const date = safeDate(textOnly(decodeXml(parseTag(block, 'pubDate') || parseTag(block, 'dc:date'))));
     const imageTag = block.match(/<(?:enclosure|media:content|media:thumbnail)\b[^>]*>/i)?.[0] || '';
     const image = attr(imageTag, 'url') || attr(imageTag, 'href') || block.match(/<img\b[^>]*src=["'](https:\/\/[^"']+)/i)?.[1] || '';
@@ -100,7 +108,7 @@ export function parseDevArticles(input) {
     const title = textOnly(raw.title);
     const url = String(raw.url || raw.canonical_url || '');
     const canonicalUrl = validArticleUrl(raw.canonical_url, 'dev') ? raw.canonical_url : url;
-    const summary = textOnly(raw.description || raw.body_markdown || '').slice(0, 1000);
+    const summary = summaryExcerpt(raw.description || raw.body_markdown || '');
     if (!title || !validArticleUrl(url, 'dev')) continue;
     items.push({ source: 'dev', title, url, canonicalUrl, summary, publishedAt: safeDate(raw.published_at || raw.published_timestamp), editedAt: safeDate(raw.edited_at), tags: Array.isArray(raw.tag_list) ? raw.tag_list.map(textOnly).slice(0, 12) : [], image: /^https:\/\//.test(raw.cover_image || '') ? raw.cover_image : null });
   }
@@ -128,15 +136,38 @@ async function request(fetcher, url, accept = SOURCE_HEADERS.accept) {
 }
 
 export async function fetchDevArticles(fetcher = fetch) {
-  const items = [];
-  for (let page = 1; page <= 20; page++) {
-    const response = await request(fetcher, `https://dev.to/api/articles?username=tpecka180&per_page=100&page=${page}`, 'application/json');
-    const data = await response.json();
-    const batch = parseDevArticles(data);
-    items.push(...batch);
-    if (batch.length < 100 || items.length >= 500) break;
+  const [apiResult, rssResult] = await Promise.allSettled([
+    (async () => {
+      const items = [];
+      for (let page = 1; page <= 20; page++) {
+        const response = await request(fetcher, `https://dev.to/api/articles?username=tpecka180&per_page=100&page=${page}`, 'application/json');
+        const batch = parseDevArticles(await response.json());
+        items.push(...batch);
+        if (batch.length < 100 || items.length >= 500) break;
+      }
+      return items;
+    })(),
+    (async () => {
+      const response = await request(fetcher, 'https://dev.to/feed/tpecka180', 'application/rss+xml, application/xml, text/xml');
+      return parseRss(await response.text(), 'dev');
+    })()
+  ]);
+  const apiItems = apiResult.status === 'fulfilled' ? apiResult.value : [];
+  const rssItems = rssResult.status === 'fulfilled' ? rssResult.value : [];
+  if (!apiItems.length && !rssItems.length) throw new Error(`DEV API and RSS failed: ${apiResult.reason?.message || 'API unavailable'}; ${rssResult.reason?.message || 'RSS unavailable'}`);
+  const byUrl = new Map();
+  for (const article of [...rssItems, ...apiItems]) {
+    const current = byUrl.get(article.url);
+    if (!current) byUrl.set(article.url, article);
+    else byUrl.set(article.url, {
+      ...current,
+      ...article,
+      summary: article.summary?.length > current.summary?.length ? article.summary : current.summary,
+      tags: article.tags?.length ? article.tags : current.tags,
+      image: article.image || current.image
+    });
   }
-  return items;
+  return [...byUrl.values()];
 }
 
 export async function fetchHashnodeArticles(fetcher = fetch) {
@@ -221,6 +252,7 @@ export function mergeFeeds(existing, dev, hashnode, catalog, now = new Date().to
   const ordered = unique.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || a.id.localeCompare(b.id));
   const pruned = dev.length > 0 && hashnode.length > 0 ? Math.max(0, ordered.length - MAX_IMPORTED) : 0;
   const retained = pruned ? ordered.slice(0, MAX_IMPORTED) : ordered;
+  if (dev.length > 0 && hashnode.length > 0) for (const item of retained) item.summary = summaryExcerpt(item.summary);
   const changed = JSON.stringify(retained) !== before;
   const priorById = new Map(previous.map(item => [item.id, item]));
   const added = retained.filter(item => !priorById.has(item.id)).length;
