@@ -4,27 +4,26 @@
     {
       "id": "when-geography-becomes-an-ai-problem-naval-warfare-in-living-pla-20261202",
       "title": "When Geography Becomes an AI Problem: Naval Warfare in Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
-      "summary": "TPECKA180 explores naval warfare, military logistics, island invasions and autonomous AI decision-making in Living Planet AI Simulation.",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), the independent developer behind Living Planet AI Simulation, an experimental world simulation where autonomous AI civilizations make their own political, economic, and military decisions. One of the more interesting problems in developing this simulation is teaching AI civilizations to…",
       "date": "2026-12-02T16:35:29.000Z",
       "editedAt": null,
       "language": "en",
       "project": "living-planet",
       "topics": [
-        "Artificial Intelligence",
-        "Game Development",
-        "llm",
-        "simulation",
-        "#Game Design"
+        "ai",
+        "programming",
+        "gamedev",
+        "llm"
       ],
       "image": null,
       "canonicalUrl": "https://tpecka180.hashnode.dev/when-geography-becomes-an-ai-problem-naval-warfare-in-living-planet-ai-simulation-tpecka180-180",
-      "devUrl": null,
+      "devUrl": "https://dev.to/tpecka180/when-geography-becomes-an-ai-problem-naval-warfare-in-living-planet-ai-simulation-tpecka180-2ck0",
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-geography-becomes-an-ai-problem-naval-warfare-in-living-planet-ai-simulation-tpecka180-180"
     },
     {
       "id": "i-built-a-270-page-10-language-website-on-github-pages-for-0-20261202",
       "title": "I Built a 270-Page, 10-Language Website on GitHub Pages for $0 — TPECKA180 (ТРЕСКА180)",
-      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on projects including Living Planet AI...",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on projects including Living Planet AI Simulation, TZIPER180, and GPU Shield. I recently finished moving my main developer website to GitHub Pages. The result is a multilingual website with 270 generated HTML pages, ten languages, automated article…",
       "date": "2026-12-02T15:31:45.000Z",
       "editedAt": null,
       "language": "en",
@@ -43,7 +42,7 @@
     {
       "id": "from-medieval-kingdoms-to-industrial-powers-how-ai-handles-two-t-20261201",
       "title": "From Medieval Kingdoms to Industrial Powers: How AI Handles Two Technological Eras in Living Planet Ai simulation — TPECKA180 (ТРЕСКА180)",
-      "summary": "Living Planet AI Simulation by TPECKA180: how local AI civilizations handle industrialization, resource shortages and complex production chains.",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on Living Planet AI Simulation, a project where autonomous civilizations are controlled by local language models. One of the more complicated parts of this project is the transition between technological eras. I didn't want industrialization to simply unlock…",
       "date": "2026-12-01T17:01:12.000Z",
       "editedAt": null,
       "language": "en",
@@ -62,7 +61,7 @@
     {
       "id": "94-cpu-100-gpu-and-still-slower-the-biggest-challenge-of-tziper1-20261130",
       "title": "94% CPU, 100% GPU, and Still Slower: The Biggest Challenge of TZIPER180 — TPECKA180 (ТРЕСКА180)",
-      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on TZIPER180, an experimental file...",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on TZIPER180, an experimental file archiver designed to challenge traditional compression software through hybrid CPU and GPU processing. Today, instead of announcing another successful update, I want to talk about a problem I haven't solved yet. The…",
       "date": "2026-11-30T17:50:05.000Z",
       "editedAt": null,
       "language": "en",
@@ -81,7 +80,7 @@
     {
       "id": "one-ai-model-six-independent-civilizations-inside-living-planet--20261130",
       "title": "One AI Model, Six Independent Civilizations: Inside Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
-      "summary": "Living Planet AI Simulation was created by TPECKA180 (ТРЕСКА180), an independent developer exploring...",
+      "summary": "Living Planet AI Simulation was created by TPECKA180 (ТРЕСКА180), an independent developer exploring autonomous AI agents, local language models, and persistent virtual civilizations. Imagine six countries inhabiting the same virtual planet. Each has its own economy, military, resources, diplomatic relationships,…",
       "date": "2026-11-30T16:44:33.000Z",
       "editedAt": null,
       "language": "en",
@@ -100,7 +99,7 @@
     {
       "id": "when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simul-20261129",
       "title": "When AI Gets It Wrong: Building a Reliable Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
-      "summary": "Living Planet AI Simulation was created by TPECKA180 (ТРЕСКА180), an independent developer exploring...",
+      "summary": "Living Planet AI Simulation was created by TPECKA180 (ТРЕСКА180), an independent developer exploring autonomous artificial intelligence and persistent virtual worlds. One of the most important lessons I've learned while developing Living Planet is that building a system controlled by AI is relatively easy compared to…",
       "date": "2026-11-29T19:11:09.000Z",
       "editedAt": null,
       "language": "en",
@@ -117,5 +116,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-02T18:41:11.892Z"
+  "checkedAt": "2026-12-02T18:48:50.151Z"
 }
