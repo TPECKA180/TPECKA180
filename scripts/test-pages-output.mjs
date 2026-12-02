@@ -41,10 +41,13 @@ for(const item of importedItems){
  assert.ok(ru.includes(htmlEscape(item.title)),'Synced title is absent from static HTML');
  assert.ok(ru.includes(htmlEscape(item.summary)),'Synced opening description is absent from static HTML');
  assert.ok(activity.includes(htmlEscape(item.title)),'Synced publication is missing from static chronology');
- assert.ok(newsSection.includes(htmlEscape(item.title)),'Recent synced publication is missing from static news');
  if(item.devUrl)assert.ok(activity.includes(item.devUrl),'DEV link is missing from static chronology');
  if(item.hashnodeUrl)assert.ok(activity.includes(item.hashnodeUrl),'Hashnode link is missing from static chronology');
 }
+for(const item of [...importedItems].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,5))assert.ok(newsSection.includes(htmlEscape(item.title)),'One of the five newest synced publications is missing from static news');
+const sourceButtons=ru.match(/class="publication-source-link publication-source-(?:dev|hashnode)"/g)||[];
+assert.ok(sourceButtons.length>=2,'DEV and Hashnode source buttons are missing from the static article catalog');
+assert.ok(!fs.readFileSync(path.resolve('static/catalog.js'),'utf8').includes('dev.to/api/articles'),'DEV articles must come from the server-built publication snapshot, not temporary browser cards');
 const relatedTopic=fs.readFileSync(path.join(dist,'knowledge/ai-agents/index.html'),'utf8');
 const agentArticle=importedItems.find(item=>(item.topics||[]).some(tag=>tag.toLowerCase().includes('agent')));
 if(agentArticle)assert.ok(relatedTopic.includes(htmlEscape(agentArticle.title)),'Related imported post is missing from its static topic page');
