@@ -43,6 +43,7 @@ jobs:
         run: node scripts/update-publications.mjs
       - name: Sync GitHub project data
         if: github.event_name != 'schedule' || github.event.schedule == '43 6 * * *'
+        continue-on-error: true
         run: node scripts/update-projects.mjs
       - name: Save updated public data
         id: save
