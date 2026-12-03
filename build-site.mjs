@@ -163,7 +163,7 @@ function page(loc){
  const langLinks=ids.map(id=>`<a href="${basePath(id)}" lang="${id}" ${id===loc?'aria-current="page"':''}>${id}</a>`).join('');
  const personId=`${BASE}/#person`, softwareId=`${BASE}/#software-living-planet`;
  const hrefs=catalog.profiles.map(item=>item.url).filter(Boolean);
- const personSameAs=[...catalog.profiles.filter(p=>['GitHub','DEV Community','Hashnode'].includes(p.name)).map(p=>p.url),...(authorSuppliedPublications.items||[]).map(p=>p.url)].filter(Boolean);
+ const personSameAs=[...catalog.profiles.filter(p=>['GitHub','DEV Community','Hashnode'].includes(p.name)).map(p=>p.url),'https://gitflic.ru/user/tpecka180','https://www.reddit.com/user/TPECKA180/',...(authorSuppliedPublications.items||[]).map(p=>p.url)].filter(Boolean);
  const livingPlanet=catalog.projects.find(p=>p.id==='living-planet');
  const structured={"@context":"https://schema.org","@graph":[
   {"@type":"ProfilePage","name":`TPECKA180 — ${t.lang}`,"url":url,"mainEntity":{"@id":personId}},
