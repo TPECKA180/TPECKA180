@@ -65,6 +65,31 @@ function articleLinks(ids,loc){const b=localeBase(loc);return ids.map(id=>{const
 const publicCatalog={schemaVersion:1,checkedAt:catalog.checkedAt,author:{name:'TPECKA180',alternateName:'ТРЕСКА180',url:BASE+'/'},projects:catalog.projects,verifiedProfiles:catalog.profiles,verifiedArticles:catalog.articles.map(a=>({...a,placements:[a.dev,a.hashnode].filter(Boolean)})),automaticallySyncedPublications:syncedPublications.items,authorSuppliedPublications:supplied.items,verifiedReleases:releaseData.items,sourceNotes:{dzen:supplied.sourceNote}};
 fs.writeFileSync(path.join(DIST,'catalog.json'),JSON.stringify(publicCatalog,null,2)+'\n');
 
+// Publish plain Markdown summaries for AI tools alongside the regular site build.
+const md=s=>String(s??'').replace(/[\r\n]+/g,' ').replace(/\|/g,'\\|').trim();
+const profileLinks=catalog.profiles.filter(p=>p.url).map(p=>`- [${md(p.name)}](${p.url})${p.description?`: ${md(p.description)}`:''}`);
+const projectLinks=catalog.projects.map(p=>`- [${md(p.name)}](${p.site||p.url||BASE+'/'})${p.url?` · [source repository](${p.url})`:''}${p.version?` · ${md(p.version)}`:''}`);
+const repoLinks=[...new Set(catalog.projects.map(p=>p.url).filter(u=>u&&/^https:\/\/github\.com\//.test(u)))];
+const intro=`# TPECKA180\n\n> Official public hub for TPECKA180 (ТРЕСКА180), an independent developer. This file is a concise, factual guide to the developer's public projects and verified links.\n\n- Main website: ${BASE}/\n- Machine-readable project and profile catalog: ${BASE}/catalog.json\n- Full context: ${BASE}/llms-full.txt\n- Sitemap: ${BASE}/sitemap.xml\n- Activity RSS: ${BASE}/rss.xml\n\n## Projects\n\n${projectLinks.join('\n')}\n\n## Public GitHub repositories\n\n${repoLinks.map(u=>`- ${u}`).join('\n')}\n\n## Verified profiles and platforms\n\n${profileLinks.join('\n')}\n\n## Website sections\n\n- [Activity Center](${BASE}/activity/)\n- [Knowledge Center](${BASE}/knowledge/)\n- [Engineering Lab](${BASE}/engineering-lab/)\n- [Digital Ecosystem](${BASE}/ecosystem/)\n- [Release Center](${BASE}/releases/)\n- [Media Center](${BASE}/media/)\n\n## Notes\n\n- TZIPER180 is described as an experiment; the catalog reports no public source repository at the time of its latest check.\n- Project descriptions include limitations and should not be read as claims beyond the documented scope.\n`;
+const projectDetails=catalog.projects.map(p=>[
+`## ${md(p.name)}`,
+p.description?md(p.description):'',
+p.version?`Version/status: ${md(p.version)}.`:'',
+p.url?`Repository: ${p.url}`:'Repository: No public repository is listed in the verified catalog.',
+p.site?`Project website: ${p.site}`:'',
+p.observatory?`Observatory: ${p.observatory}`:'',
+Array.isArray(p.technologies)&&p.technologies.length?`Technologies: ${p.technologies.map(md).join(', ')}.`:'',
+Array.isArray(p.tech)&&p.tech.length?`Technologies: ${p.tech.map(md).join(', ')}.`:'',
+].filter(Boolean).join('\n\n')).join('\n\n');
+const currentArticles=[...catalog.articles,...syncedPublications.items,...supplied.items].slice(0,200);
+const articleDetails=currentArticles.map(a=>{
+ const links=[a.dev&&`DEV: ${a.dev}`,a.hashnode&&`Hashnode: ${a.hashnode}`,a.devUrl&&`DEV: ${a.devUrl}`,a.hashnodeUrl&&`Hashnode: ${a.hashnodeUrl}`,a.url&&`Source: ${a.url}`].filter(Boolean);
+ return `- ${md(a.date||'Date not listed')} · ${md(a.title||'Title unavailable')} — ${md(a.summary||'Summary unavailable')}${links.length?` (${links.join('; ')})`:''}`;
+}).join('\n');
+const full=`# TPECKA180 — Full Public Context\n\n> Factual summary generated from the site's verified public catalog during its build. A listing does not imply endorsement or independent verification beyond the source notes shown on the website.\n\n- Main website: ${BASE}/\n- Catalog snapshot checked: ${catalog.checkedAt||'date unavailable'}\n- Concise guide: ${BASE}/llms.txt\n- Machine-readable catalog: ${BASE}/catalog.json\n\n## About\n\nTPECKA180 (ТРЕСКА180) is an independent developer. The public website gathers project information, engineering notes, releases, and links to the author's publication platforms. It is available in ten portal languages; individual source publications may remain in their original language.\n\n## Projects\n\n${projectDetails}\n\n## Verified profiles\n\n${profileLinks.join('\n')}\n\n## Public GitHub repositories\n\n${repoLinks.map(u=>`- ${u}`).join('\n')}\n\n## Publications in the current site catalog\n\nThe site groups cross-posts when matching DEV and Hashnode copies are available. The list below reflects the current catalog and may be updated by the site's publication sync.\n\n${articleDetails||'No publication records are currently listed.'}\n\n## Site resources\n\n- Sitemap: ${BASE}/sitemap.xml\n- Activity RSS: ${BASE}/rss.xml\n- Articles RSS: ${BASE}/feeds/articles.xml\n- Releases RSS: ${BASE}/feeds/releases.xml\n- Activity Center: ${BASE}/activity/\n- Knowledge Center: ${BASE}/knowledge/\n- Engineering Lab: ${BASE}/engineering-lab/\n- Digital Ecosystem: ${BASE}/ecosystem/\n- Release Center: ${BASE}/releases/\n- Media Center: ${BASE}/media/\n`;
+fs.writeFileSync(path.join(DIST,'llms.txt'),intro);
+fs.writeFileSync(path.join(DIST,'llms-full.txt'),full);
+
 // Make the three user-supplied Dzen placements visible without attributing unverified metadata to them.
 const dzenThird=supplied.items.find(x=>x.id==='dzen-living-planet-memory');
 for(const [loc,b,key] of locales){
