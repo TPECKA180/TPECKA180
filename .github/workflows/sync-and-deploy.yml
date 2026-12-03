@@ -5,7 +5,7 @@ name: Sync public data and publish Pages
     branches: [main]
     paths-ignore: ["dist/**"]
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "13,43 * * * *"
     - cron: "43 6 * * *"
   workflow_dispatch: {}
 
@@ -41,7 +41,6 @@ jobs:
       - name: Test feed normalization and retention safeguards
         run: node scripts/test-automation.mjs
       - name: Sync DEV and Hashnode publications
-        if: github.event_name != 'schedule' || github.event.schedule == '7,37 * * * *'
         run: node scripts/update-publications.mjs
       - name: Sync GitHub project data
         if: github.event_name != 'schedule' || github.event.schedule == '43 6 * * *'
