@@ -1,6 +1,13 @@
 const key='d380a80c1e4f450e9bc6fa220c71c445';
 const root='https://tpecka180.github.io/TPECKA180';
-const urls=['','ru/','es/','de/','fr/','pt-br/','zh-cn/','ja/','ko/','it/'].map(x=>`${root}/${x}`);
+const locales=['','ru/','es/','de/','fr/','pt-br/','zh-cn/','ja/','ko/','it/'];
+// These localized static pages surface synced posts and releases in rendered HTML.
+// The workflow runs this only after a successful deployment.
+const urls=locales.flatMap(locale=>[
+ `${root}/${locale}`,
+ `${root}/${locale}activity/`,
+ `${root}/${locale}releases/`,
+]);
 const keyLocation=`${root}/${key}.txt`;
 let failures=0;
 for(const url of urls){
