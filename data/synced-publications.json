@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "beyond-cpu-only-compression-designing-the-t180-dual-memory-engin-20261203",
+      "title": "Beyond CPU-Only Compression: Designing the T180 Dual Memory Engine for TZIPER180 — TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on TZIPER180, an experimental lossless file archiver designed to explore heterogeneous CPU and GPU compression. Today, I want to introduce the architecture I am planning to develop as the foundation of its future compression engine. I call it the T180 Dual…",
+      "date": "2026-12-03T17:16:43.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "tziper180",
+      "topics": [
+        "programming",
+        "ccp",
+        "performance",
+        "algorithms"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/beyond-cpu-only-compression-designing-the-t180-dual-memory-engine-for-tziper180-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/beyond-cpu-only-compression-designing-the-t180-dual-memory-engine-for-tziper180-tpecka180-3okn",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/beyond-cpu-only-compression-designing-the-t180-dual-memory-engine-for-tziper180-tpecka180-180"
+    },
+    {
       "id": "when-geography-becomes-an-ai-problem-naval-warfare-in-living-pla-20261202",
       "title": "When Geography Becomes an AI Problem: Naval Warfare in Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), the independent developer behind Living Planet AI Simulation, an experimental world simulation where autonomous AI civilizations make their own political, economic, and military decisions. One of the more interesting problems in developing this simulation is teaching AI civilizations to…",
@@ -116,5 +135,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-02T18:48:50.151Z"
+  "checkedAt": "2026-12-03T17:48:27.177Z"
 }
