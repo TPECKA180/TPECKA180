@@ -82,6 +82,46 @@
       "url": "https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
       "verified": true,
       "description": "A separate public observatory for the Living Planet simulation."
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "handle": "u/TPECKA180",
+      "category": "writing",
+      "language": "English, Russian",
+      "url": "https://www.reddit.com/user/TPECKA180/",
+      "verified": true,
+      "description": "Official author profile and public community posts."
+    },
+    {
+      "id": "dtf",
+      "name": "DTF",
+      "handle": "TPECKA180",
+      "category": "writing",
+      "language": "Russian",
+      "url": "https://dtf.ru/id3572967",
+      "verified": true,
+      "description": "Official author profile and publications on DTF."
+    },
+    {
+      "id": "dzen",
+      "name": "Дзен / Dzen",
+      "handle": "TPECKA180",
+      "category": "writing",
+      "language": "Russian",
+      "url": "https://dzen.ru/id/6b0c16cc3fba1378fcc89f71",
+      "verified": true,
+      "description": "Official author channel on Dzen."
+    },
+    {
+      "id": "habr",
+      "name": "Хабр / Habr",
+      "handle": "TPECKA180",
+      "category": "writing",
+      "language": "Russian",
+      "url": "https://habr.com/ru/users/TPECKA180/",
+      "verified": true,
+      "description": "Official author profile and technical publications on Habr."
     }
   ],
   "projects": [
