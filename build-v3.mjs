@@ -6,6 +6,14 @@ const ROOT=path.dirname(fileURLToPath(import.meta.url)), DIST=path.join(ROOT,'di
 const GOOGLE_VERIFICATION=process.env.SITE_GOOGLE_VERIFICATION??'', YANDEX_VERIFICATION=process.env.SITE_YANDEX_VERIFICATION??'';
 const verificationTags=[GOOGLE_VERIFICATION&&`<meta name="google-site-verification" content="${GOOGLE_VERIFICATION}">`,YANDEX_VERIFICATION&&`<meta name="yandex-verification" content="${YANDEX_VERIFICATION}">`].filter(Boolean).join('');
 const catalog=JSON.parse(fs.readFileSync(path.join(ROOT,'data/catalog.json'),'utf8'));
+const PERSON_SAME_AS=[...new Set([
+ ...catalog.profiles.map(profile=>profile.url),
+ 'https://gitflic.ru/user/tpecka180',
+ 'https://www.reddit.com/user/TPECKA180/',
+ 'https://dtf.ru/id3572967',
+ 'https://dzen.ru/id/6b0c16cc3fba1378fcc89f71',
+ 'https://habr.com/ru/users/TPECKA180/'
+].filter(Boolean))];
 const supplied=JSON.parse(fs.readFileSync(path.join(ROOT,'data/author-supplied-publications.json'),'utf8'));
 const releaseData=JSON.parse(fs.readFileSync(path.join(ROOT,'data/releases.json'),'utf8'));
 const syncedPublications=JSON.parse(fs.readFileSync(path.join(ROOT,'data/synced-publications.json'),'utf8'));
@@ -55,7 +63,7 @@ function linksFor(loc){const b=localeBase(loc),u=labelsFor(loc);return `<nav cla
 function alternates(slug){return locales.map(([id,b])=>`<link rel="alternate" hreflang="${id.toLowerCase()}" href="${BASE}/${b}${slug}">`).join('')+`<link rel="alternate" hreflang="x-default" href="${BASE}/${slug}">`;}
 function shell(loc,slug,title,description,content,type='WebPage'){
  const b=localeBase(loc),url=`${BASE}/${b}${slug}`,u=labelsFor(loc),alt=alternates(slug);
- const ld={'@context':'https://schema.org','@type':type,'name':title,'description':description,'url':url,'inLanguage':loc,'author':{'@type':'Person','name':'TPECKA180','alternateName':'ТРЕСКА180','url':BASE+'/','sameAs':catalog.profiles.map(p=>p.url)}};
+ const ld={'@context':'https://schema.org','@type':type,'name':title,'description':description,'url':url,'inLanguage':loc,'author':{'@type':'Person','name':'TPECKA180 (ТРЕСКА180)','alternateName':['TPECKA180','ТРЕСКА180'],'description':'TPECKA180, also known as ТРЕСКА180, is an independent developer.','url':BASE+'/','sameAs':PERSON_SAME_AS}};
  return `<!doctype html><html lang="${$(loc)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${$(title)} · TPECKA180</title><meta name="description" content="${$(description)}">${verificationTags}<link rel="canonical" href="${url}">${alt}<meta property="og:type" content="website"><meta property="og:site_name" content="TPECKA180"><meta property="og:title" content="${$(title)}"><meta property="og:description" content="${$(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${BASE}/assets/banner.jpg"><link rel="icon" href="/assets/avatar.png"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/catalog.css"><script type="application/ld+json">${jsonld(ld)}</script></head><body><a class="skip" href="#main">${$(u.back)}</a><header class="topbar"><a class="wordmark" href="/${b}"><img src="/assets/avatar.png" alt=""><span>TPECKA180</span></a>${linksFor(loc)}<label class="language-menu"><span class="sr-only">${$(u.available)}</span><select aria-label="${$(u.available)}">${locales.map(([id,path])=>`<option value="/${path}${slug}" ${id===loc?'selected':''}>${id}</option>`).join('')}</select></label></header><main id="main" class="article-page global-page"><p class="eyebrow">TPECKA180 · ${$(u.snapshot)} · ${$(snapshotDate)}</p><h1>${$(title)}</h1><p class="lede">${$(description)}</p>${content}</main><footer class="footer"><a class="footer-brand" href="/${b}"><img src="/assets/avatar.png" alt=""><b>TPECKA180 · ТРЕСКА180</b></a><span>${$(u.available)}</span><small>© 2026 TPECKA180</small></footer><script src="/catalog.js" defer></script><script>document.querySelectorAll('.language-menu select').forEach(s=>s.addEventListener('change',()=>location.href=s.value));</script></body></html>`;
 }
 function card(title,summary,href,meta=''){return `<article class="focus-card global-card"><small>${$(meta)}</small><h2><a href="${$(href)}">${$(title)}</a></h2><p>${$(summary)}</p></article>`;}
