@@ -35,15 +35,20 @@
 
 })();;
 (function TPECKA180_DEVTOOLS_MASCOT(){
- const key='tpecka180MascotShown';let printed=false;
- try{printed=sessionStorage.getItem(key)==='1'}catch{}
- if(printed)return;
+ const key='tpecka180MascotShown';
  const scriptUrl=document.currentScript?.src||new URL('catalog.js',location.href).href;
  const artUrl=new URL('mascot-ascii.txt',scriptUrl).href;
- const show=()=>{
-  if(window.outerWidth-window.innerWidth<=160&&window.outerHeight-window.innerHeight<=160)return;
-  try{if(sessionStorage.getItem(key)==='1')return;sessionStorage.setItem(key,'1')}catch{if(window.__tpeckaMascotShown)return;window.__tpeckaMascotShown=true}
-  fetch(artUrl).then(r=>r.ok?r.text():null).then(art=>{if(!art)return;console.log('%c'+art,'font-family: monospace; font-size: 9px; line-height: 1.05; color: #5b8ff9; font-weight: bold;');console.log('%cTPECKA180 (ТРЕСКА180) // Системы в норме. Добро пожаловать под капот!','font-family: monospace; font-size: 12px; color: #5b8ff9; font-weight: bold;')}).catch(()=>{});
+ const greeting='Я TPECKA180 — создаю полную ересь (Введи TPECKA180 в консоли для повторного вызова ненужной ереси)';
+ const wasShown=()=>{try{return sessionStorage.getItem(key)==='1'}catch{return Boolean(window.__tpeckaMascotShown)}};
+ const markShown=()=>{try{sessionStorage.setItem(key,'1')}catch{window.__tpeckaMascotShown=true}};
+ const show=(manual=false)=>{
+  if(!manual&&(window.outerWidth-window.innerWidth<=160&&window.outerHeight-window.innerHeight<=160||wasShown()))return;
+  markShown();
+  fetch(artUrl).then(r=>r.ok?r.text():null).then(art=>{if(!art)return;console.log('%c'+art,'font-family: monospace; font-size: 9px; line-height: 1.05; color: #5b8ff9; font-weight: bold;');console.log('%c'+greeting,'font-family: monospace; font-size: 12px; color: #5b8ff9; font-weight: bold;')}).catch(()=>{});
  };
+ const aliases=['TPECKA180','tpecka180','treska180'];
+ for(const alias of aliases){
+  Object.defineProperty(window,alias,{configurable:true,enumerable:false,get(){show(true);return 'TPECKA180 // Ересь вызвана.'}});
+ }
  window.addEventListener('resize',show);show();
 })();
