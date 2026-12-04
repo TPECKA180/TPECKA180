@@ -34,3 +34,16 @@
  q?.addEventListener('input',search);filter?.addEventListener('change',search);
 
 })();;
+(function TPECKA180_DEVTOOLS_MASCOT(){
+ const key='tpecka180MascotShown';let printed=false;
+ try{printed=sessionStorage.getItem(key)==='1'}catch{}
+ if(printed)return;
+ const scriptUrl=document.currentScript?.src||new URL('catalog.js',location.href).href;
+ const artUrl=new URL('mascot-ascii.txt',scriptUrl).href;
+ const show=()=>{
+  if(window.outerWidth-window.innerWidth<=160&&window.outerHeight-window.innerHeight<=160)return;
+  try{if(sessionStorage.getItem(key)==='1')return;sessionStorage.setItem(key,'1')}catch{if(window.__tpeckaMascotShown)return;window.__tpeckaMascotShown=true}
+  fetch(artUrl).then(r=>r.ok?r.text():null).then(art=>{if(!art)return;console.log('%c'+art,'font-family: monospace; font-size: 9px; line-height: 1.05; color: #5b8ff9; font-weight: bold;');console.log('%cTPECKA180 (ТРЕСКА180) // Системы в норме. Добро пожаловать под капот!','font-family: monospace; font-size: 12px; color: #5b8ff9; font-weight: bold;')}).catch(()=>{});
+ };
+ window.addEventListener('resize',show);show();
+})();

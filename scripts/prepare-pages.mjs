@@ -26,7 +26,23 @@ function walk(dir){
  }
 }
 walk(dist);
+const mascot=fs.readFileSync(path.join(root,'static','mascot-ascii.txt'),'utf8').replace(/\r?\n+$/,'');
+const mascotComment=`<!--\n${mascot.replace(/--/g,'~~')}\n-->`;
+let commented=0;
+function addMascotComment(dir){
+ for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+  const file=path.join(dir,entry.name);
+  if(entry.isDirectory()){addMascotComment(file);continue;}
+  if(path.extname(file).toLowerCase()!=='.html')continue;
+  const html=fs.readFileSync(file,'utf8');
+  if(html.includes('TPECKA180 ASCII mascot'))continue;
+  const updated=html.replace(/<body\b[^>]*>/i,opening=>`${opening}\n<!-- TPECKA180 ASCII mascot\n${mascot.replace(/--/g,'~~')}\n-->`);
+  if(updated===html)continue;
+  fs.writeFileSync(file,updated);commented++;
+ }
+}
+addMascotComment(dist);
 fs.writeFileSync(path.join(dist,'.nojekyll'),'');
 const index=path.join(dist,'index.html');
 if(!fs.existsSync(index))throw new Error('Root index.html was not generated');
-console.log(`Prepared GitHub Pages project site at ${prefix}/; updated ${updated} static files.`);
+console.log(`Prepared GitHub Pages project site at ${prefix}/; updated ${updated} static files and added mascot comments to ${commented} HTML pages.`);
