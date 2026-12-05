@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "building-an-independent-software-directory-that-grows-automatica-20261205",
+      "title": "Building an Independent Software Directory That Grows Automatically - TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer, and today I want to introduce my new project: Awesome Indie Projects. While promoting my own software, I noticed a problem with how independent projects are discovered. You can spend months building an application, experimenting with unusual ideas, improving…",
+      "date": "2026-12-05T14:23:11.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "independent",
+      "topics": [
+        "opensource",
+        "github",
+        "python",
+        "devlog"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/building-an-independent-software-directory-that-grows-automatically-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/building-an-independent-software-directory-that-grows-automatically-tpecka180-trieska180-4f0",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/building-an-independent-software-directory-that-grows-automatically-tpecka180-180"
+    },
+    {
       "id": "beyond-cpu-only-compression-designing-the-t180-dual-memory-engin-20261203",
       "title": "Beyond CPU-Only Compression: Designing the T180 Dual Memory Engine for TZIPER180 — TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer working on TZIPER180, an experimental lossless file archiver designed to explore heterogeneous CPU and GPU compression. Today, I want to introduce the architecture I am planning to develop as the foundation of its future compression engine. I call it the T180 Dual…",
@@ -135,5 +154,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-03T17:48:27.177Z"
+  "checkedAt": "2026-12-05T15:56:09.261Z"
 }
