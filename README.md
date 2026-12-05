@@ -6,5 +6,6 @@
 
 - [Living Planet](https://github.com/TPECKA180/living-planet) — симулятор цивилизаций под управлением ИИ.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — защита видеокарты.
+- [awesome indie projects](https://github.com/TPECKA180/awesome-indie-projects) - глобальный спискко проектов GitHub
 
 ### Основной сайт : https://tpecka180.github.io/TPECKA180/
