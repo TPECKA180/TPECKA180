@@ -10,7 +10,7 @@
 
 ### Основной сайт : https://tpecka180.github.io/TPECKA180/
 
-![github-snake](https://githubusercontent.com
+![github-snake](https://githubusercontent.com)
 
 
 
