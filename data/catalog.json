@@ -185,6 +185,25 @@
         "LZMA2",
         "DirectCompute"
       ]
+    },
+    {
+      "id": "awesome-indie-projects",
+      "name": "Awesome Indie Projects",
+      "subtitle": "A public directory of independent GitHub projects",
+      "category": "Open-source directory",
+      "status": "Active development",
+      "version": "Directory",
+      "repos": 1,
+      "stars": null,
+      "forks": null,
+      "url": "https://github.com/TPECKA180/awesome-indie-projects",
+      "site": "https://tpecka180.github.io/awesome-indie-projects/",
+      "description": "A public directory for discovering independent GitHub projects. The directory's project count changes over time and is intentionally not mirrored here.",
+      "technologies": [
+        "GitHub",
+        "Open-source projects",
+        "Project discovery"
+      ]
     }
   ],
   "articles": [

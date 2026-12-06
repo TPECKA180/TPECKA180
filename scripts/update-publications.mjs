@@ -50,6 +50,7 @@ function detectLanguage(title, summary) {
 
 function detectProject(title, tags = []) {
   const text = `${title} ${tags.join(' ')}`.toLowerCase();
+  if (/awesome[\s-]+indie[\s-]+projects|awesome-indie-projects/.test(text)) return 'awesome-indie-projects';
   if (/tziper/.test(text)) return 'tziper180';
   if (/gpu.?shield/.test(text)) return 'gpu-shield';
   if (/living.?planet|civilization|civilisation/.test(text)) return 'living-planet';
