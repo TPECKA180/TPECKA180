@@ -48,8 +48,8 @@ function detectLanguage(title, summary) {
   return cyrillic > Math.max(2, text.length * 0.12) ? 'ru' : 'en';
 }
 
-function detectProject(title, tags = []) {
-  const text = `${title} ${tags.join(' ')}`.toLowerCase();
+function detectProject(title, tags = [], summary = '') {
+  const text = `${title} ${tags.join(' ')} ${summary}`.toLowerCase();
   if (/awesome[\s-]+indie[\s-]+projects|awesome-indie-projects/.test(text)) return 'awesome-indie-projects';
   if (/tziper/.test(text)) return 'tziper180';
   if (/gpu.?shield/.test(text)) return 'gpu-shield';
@@ -209,7 +209,7 @@ function upsert(items, incoming) {
   const otherKey=incoming.source==='dev'?'hashnodeUrl':'devUrl';
   let row = items.find(existing => existing[ownKey]===incoming.url || (existing[otherKey]&&sameStory(incoming,existing)));
   if (!row) {
-    row = { id: stableId(incoming), title: incoming.title, summary: incoming.summary || '', date: incoming.publishedAt || '', editedAt: incoming.editedAt || null, language: detectLanguage(incoming.title, incoming.summary), project: detectProject(incoming.title, incoming.tags), topics: incoming.tags || [], image: incoming.image || null, canonicalUrl: incoming.canonicalUrl || incoming.url, devUrl: null, hashnodeUrl: null };
+    row = { id: stableId(incoming), title: incoming.title, summary: incoming.summary || '', date: incoming.publishedAt || '', editedAt: incoming.editedAt || null, language: detectLanguage(incoming.title, incoming.summary), project: detectProject(incoming.title, incoming.tags, incoming.summary), topics: incoming.tags || [], image: incoming.image || null, canonicalUrl: incoming.canonicalUrl || incoming.url, devUrl: null, hashnodeUrl: null };
     items.push(row);
   }
   const key = incoming.source === 'dev' ? 'devUrl' : 'hashnodeUrl';
@@ -221,6 +221,8 @@ function upsert(items, incoming) {
   if (incoming.image) updates.image = incoming.image;
   if (incoming.tags?.length && (!row.topics?.length || incoming.source === 'dev')) updates.topics = incoming.tags;
   if (incoming.canonicalUrl) updates.canonicalUrl = incoming.canonicalUrl;
+  const detectedProject = detectProject(incoming.title, incoming.tags, incoming.summary);
+  if (detectedProject !== 'independent') updates.project = detectedProject;
   Object.assign(row, updates);
 }
 
