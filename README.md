@@ -9,11 +9,8 @@
 - [Awesome Indie Projects](https://github.com/TPECKA180/awesome-indie-projects) — глобальный список проектов GitHub
 
 ### Основной сайт : https://tpecka180.github.io/TPECKA180/
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com" />
-  <img alt="github-snake" src="https://github.com" />
-</picture>
+
+![github-snake](https://githubusercontent.com
 
 
 
