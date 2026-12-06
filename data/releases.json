@@ -2,6 +2,24 @@
   "checkedAt": "2026-12-06",
   "items": [
     {
+      "project": "Awesome Indie Projects",
+      "repo": "awesome-indie-projects",
+      "tag_name": "v1.1.7",
+      "name": "Awesome Indie Projects 1.1.7",
+      "published_at": "2026-12-06T09:54:16Z",
+      "url": "https://github.com/TPECKA180/awesome-indie-projects/releases/tag/v1.1.7",
+      "summary": "## Awesome Indie Projects 1.1.7 - Updated submission rules: no minimum repository age or waiting period between different repositories; same-repository duplicates and immutable owner checks remain enforced. - Topic entry accepts comma-separated or space-separated values. Up to five topics are verified against the submitted repository. Search indexes have no fixed 10,000-topic ceiling and include new catalog topics dynamically. - Improved persistent, round-robin discovery with batches of ten candidates, per-candidate checkpoints, and source rotation. - Reprocessed the existing Living Planet AI Simulation Issue #2 through normal moderation. The owner was verified and the project is in the public catalog. - Updated the public rules page, catalog indexes, README links, and source documentation. The catalog contains 288 projects. - Automated verification: 113 tests passed; Python compilation and site generation passed. ### Operating notes The new source registry includes 865 proposals with provenance. The 658 proposed T2/T3 sources and 207 legal-review entries remain inactive until source-specific admission evidence is recorded. A new live scan of those candidates is not claimed in this release. This release does not include a Windows application binary. AIP Control Center remains a maintainer tool."
+    },
+    {
+      "project": "Awesome Indie Projects",
+      "repo": "awesome-indie-projects",
+      "tag_name": "v1.0.0",
+      "name": "Awesome Indie Projects 1.0.0",
+      "published_at": "2026-12-05T11:58:19Z",
+      "url": "https://github.com/TPECKA180/awesome-indie-projects/releases/tag/v1.0.0",
+      "summary": "Public release of the Awesome Indie Projects catalog, submission form, moderation rules, site, and machine-readable data. The catalog currently contains 0 projects. A controlled live acceptance test verified ownership recheck, publication, site deployment, bot response, labeling, and issue closure; the temporary listing was reverted afterward. Final local verification: 73 tests passed, compileall and git diff checks passed, and public endpoints returned HTTP 200. This catalog release contains no Windows application binary or portable app archive. See docs/TEST_REPORT.md for scope and known operational limits."
+    },
+    {
       "project": "Living Planet",
       "repo": "living-planet",
       "tag_name": "v8.5.4",
