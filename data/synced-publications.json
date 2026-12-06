@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "awesome-indie-projects-a-new-automated-platform-for-discovering--20261206",
+      "title": "Awesome Indie Projects: A New Automated Platform for Discovering Independent Software — TPECKA180 (ТРЕСКА180)",
+      "summary": "TPECKA180 Announces Awesome Indie Projects: An Automated Discovery Platform for Independent Software TPECKA180 (ТРЕСКА180), an independent software developer, announces the development of Awesome Indie Projects (AIP), a free international platform designed to discover and showcase independent software projects hosted…",
+      "date": "2026-12-06T15:31:09.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "awesome-indie-projects",
+      "topics": [
+        "opensource",
+        "github",
+        "showdev",
+        "programming"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/awesome-indie-projects-a-new-automated-platform-for-discovering-independent-software-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/awesome-indie-projects-a-new-automated-platform-for-discovering-independent-software-tpecka180-4a4b",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/awesome-indie-projects-a-new-automated-platform-for-discovering-independent-software-tpecka180-180"
+    },
+    {
       "id": "building-an-independent-software-directory-that-grows-automatica-20261205",
       "title": "Building an Independent Software Directory That Grows Automatically - TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer, and today I want to introduce my new project: Awesome Indie Projects. While promoting my own software, I noticed a problem with how independent projects are discovered. You can spend months building an application, experimenting with unusual ideas, improving…",
@@ -154,5 +173,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-06T14:05:20.675Z"
+  "checkedAt": "2026-12-06T15:57:33.358Z"
 }
