@@ -11,9 +11,18 @@
 ### Основной сайт : https://tpecka180.github.io/TPECKA180/
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/TPECKA180/TPECKA180/output/github-snake-dark.gif"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/TPECKA180/TPECKA180/output/github-snake.gif"
+  />
+  <img
+    alt="Змейка на графике контрибуций GitHub"
+    src="https://raw.githubusercontent.com/TPECKA180/TPECKA180/output/github-snake.gif"
+  />
 </picture>
 
 
