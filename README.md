@@ -10,7 +10,12 @@
 
 ### Основной сайт : https://tpecka180.github.io/TPECKA180/
 
-![github-snake](https://githubusercontent.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="github-snake" src="https://githubusercontent.com" />
+</picture>
+
 
 
 
