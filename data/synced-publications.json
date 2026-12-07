@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "beyond-keyword-search-designing-a-multilingual-semantic-search-e-20261207",
+      "title": "Beyond Keyword Search: Designing a Multilingual Semantic Search Engine Without Neural Networks — TPECKA180 (ТРЕСКА180)",
+      "summary": "TPECKA180 (ТРЕСКА180), an independent software developer, is developing a new generation of Awesome Indie Projects (AIP): a multilingual, algorithmically intelligent software search engine designed to understand natural-language queries without neural networks, large language models, embedding models, paid APIs, or a…",
+      "date": "2026-12-07T15:38:58.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "awesome-indie-projects",
+      "topics": [
+        "algorithms",
+        "computerscience",
+        "nlp",
+        "opensource"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/beyond-keyword-search-designing-a-multilingual-semantic-search-engine-without-neural-networks-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/beyond-keyword-search-designing-a-multilingual-semantic-search-engine-without-neural-networks--511e",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/beyond-keyword-search-designing-a-multilingual-semantic-search-engine-without-neural-networks-tpecka180-180"
+    },
+    {
       "id": "awesome-indie-projects-a-new-automated-platform-for-discovering--20261206",
       "title": "Awesome Indie Projects: A New Automated Platform for Discovering Independent Software — TPECKA180 (ТРЕСКА180)",
       "summary": "TPECKA180 Announces Awesome Indie Projects: An Automated Discovery Platform for Independent Software TPECKA180 (ТРЕСКА180), an independent software developer, announces the development of Awesome Indie Projects (AIP), a free international platform designed to discover and showcase independent software projects hosted…",
@@ -173,5 +192,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-06T15:57:33.358Z"
+  "checkedAt": "2026-12-07T20:13:14.259Z"
 }
