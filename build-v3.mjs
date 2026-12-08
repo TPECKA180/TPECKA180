@@ -76,7 +76,7 @@ fs.writeFileSync(path.join(DIST,'catalog.json'),JSON.stringify(publicCatalog,nul
 // Publish plain Markdown summaries for AI tools alongside the regular site build.
 const md=s=>String(s??'').replace(/[\r\n]+/g,' ').replace(/\|/g,'\\|').trim();
 const profileLinks=catalog.profiles.filter(p=>p.url).map(p=>`- [${md(p.name)}](${p.url})${p.description?`: ${md(p.description)}`:''}`);
-const projectLinks=catalog.projects.map(p=>`- [${md(p.name)}](${p.site||p.url||BASE+'/'})${p.url?` · [source repository](${p.url})`:''}${p.version?` · ${md(p.version)}`:''}`);
+const projectLinks=catalog.projects.map(p=>`- [${md(p.name)}](${p.site||p.url||BASE+'/'})${p.url?` · [source repository](${p.url})`:''}${p.marketplace?` · [GitHub Marketplace](${p.marketplace})`:''}${p.version?` · ${md(p.version)}`:''}`);
 const repoLinks=[...new Set(catalog.projects.map(p=>p.url).filter(u=>u&&/^https:\/\/github\.com\//.test(u)))];
 const intro=`# TPECKA180\n\n> Official public hub for TPECKA180 (ТРЕСКА180), an independent developer. This file is a concise, factual guide to the developer's public projects and verified links.\n\n- Main website: ${BASE}/\n- Machine-readable project and profile catalog: ${BASE}/catalog.json\n- Full context: ${BASE}/llms-full.txt\n- Sitemap: ${BASE}/sitemap.xml\n- Activity RSS: ${BASE}/rss.xml\n\n## Projects\n\n${projectLinks.join('\n')}\n\n## Public GitHub repositories\n\n${repoLinks.map(u=>`- ${u}`).join('\n')}\n\n## Verified profiles and platforms\n\n${profileLinks.join('\n')}\n\n## Website sections\n\n- [Activity Center](${BASE}/activity/)\n- [Knowledge Center](${BASE}/knowledge/)\n- [Engineering Lab](${BASE}/engineering-lab/)\n- [Digital Ecosystem](${BASE}/ecosystem/)\n- [Release Center](${BASE}/releases/)\n- [Media Center](${BASE}/media/)\n\n## Notes\n\n- TZIPER180 is described as an experiment; the catalog reports no public source repository at the time of its latest check.\n- Project descriptions include limitations and should not be read as claims beyond the documented scope.\n`;
 const projectDetails=catalog.projects.map(p=>[
@@ -85,6 +85,7 @@ p.description?md(p.description):'',
 p.version?`Version/status: ${md(p.version)}.`:'',
 p.url?`Repository: ${p.url}`:'Repository: No public repository is listed in the verified catalog.',
 p.site?`Project website: ${p.site}`:'',
+p.marketplace?`GitHub Marketplace: ${p.marketplace}`:'',
 p.observatory?`Observatory: ${p.observatory}`:'',
 Array.isArray(p.technologies)&&p.technologies.length?`Technologies: ${p.technologies.map(md).join(', ')}.`:'',
 Array.isArray(p.tech)&&p.tech.length?`Technologies: ${p.tech.map(md).join(', ')}.`:'',
