@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/main/assets/gitgalaxy/TPECKA180-galaxy-dark.svg" alt="Живая галактика GitHub-проектов TPECKA180" width="100%" />
+</p>
+
 # Привет, я TPECKA180
 
 Инди-разработчик. Создаю полную ересь, которая иногда даже работает.
