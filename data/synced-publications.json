@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "your-github-profile-is-now-a-living-universe-introducing-t180-gi-20261208",
+      "title": "Your GitHub Profile Is Now a Living Universe: Introducing T180 GitGalaxy — TPECKA180 (ТРЕСКА180)",
+      "summary": "TPECKA180 (ТРЕСКА180) , an independent software developer, introduces T180 GitGalaxy — a free and open-source tool that transforms your GitHub repository history into a living, animated universe. What if your GitHub profile could become something more than a collection of statistics, badges, and contribution graphs?…",
+      "date": "2026-12-08T15:29:42.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "independent",
+      "topics": [
+        "github",
+        "opensource",
+        "showdev",
+        "webdev"
+      ],
+      "image": "https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg",
+      "canonicalUrl": "https://tpecka180.hashnode.dev/your-github-profile-is-now-a-living-universe-introducing-t180-gitgalaxy-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/your-github-profile-is-now-a-living-universe-introducing-t180-gitgalaxy-tpecka180-trieska180-2pdb",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/your-github-profile-is-now-a-living-universe-introducing-t180-gitgalaxy-tpecka180-180"
+    },
+    {
       "id": "beyond-keyword-search-designing-a-multilingual-semantic-search-e-20261207",
       "title": "Beyond Keyword Search: Designing a Multilingual Semantic Search Engine Without Neural Networks — TPECKA180 (ТРЕСКА180)",
       "summary": "TPECKA180 (ТРЕСКА180), an independent software developer, is developing a new generation of Awesome Indie Projects (AIP): a multilingual, algorithmically intelligent software search engine designed to understand natural-language queries without neural networks, large language models, embedding models, paid APIs, or a…",
@@ -192,5 +211,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-07T20:13:14.259Z"
+  "checkedAt": "2026-12-08T19:03:58.673Z"
 }
