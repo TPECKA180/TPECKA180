@@ -204,6 +204,28 @@
         "Open-source projects",
         "Project discovery"
       ]
+    },
+    {
+      "id": "t180-gitgalaxy",
+      "name": "T180 GitGalaxy",
+      "subtitle": "Animated GitHub repository galaxy",
+      "category": "GitHub visualization",
+      "status": "Public release",
+      "version": "1.1.0",
+      "repos": 1,
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/TPECKA180/T180-GitGalaxy",
+      "site": "https://tpecka180.github.io/T180-GitGalaxy/",
+      "marketplace": "https://github.com/marketplace/actions/t180-gitgalaxy",
+      "logo": "/assets/projects/t180-gitgalaxy.png",
+      "suppressReleaseLink": true,
+      "description": "Generate an unbranded animated SVG galaxy from public GitHub repository data. Free and customizable as a GitHub Action.",
+      "technologies": [
+        "Python",
+        "GitHub Actions",
+        "SVG animation"
+      ]
     }
   ],
   "articles": [
