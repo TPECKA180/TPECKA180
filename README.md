@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/main/assets/gitgalaxy/TPECKA180-galaxy-dark.svg" alt="Живая галактика GitHub-проектов TPECKA180" width="100%" />
+  <img src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/v1.1.0-beta.1/assets/gitgalaxy/TPECKA180-galaxy-dark.svg" alt="Живая анимированная галактика GitHub-проектов TPECKA180 · GitGalaxy 1.1.0 Beta" width="100%" />
 </p>
 
 # Привет, я TPECKA180
