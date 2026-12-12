@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "can-ai-build-a-civilization-without-human-intervention-20261212",
+      "title": "Can AI Build a Civilization Without Human Intervention? — TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer working on an experimental project called Living Planet AI Simulation. Most strategy games give players control over civilizations. We build cities, manage resources, declare wars, negotiate alliances, and decide what happens next. But what if we removed…",
+      "date": "2026-12-12T07:17:28.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "living-planet",
+      "topics": [
+        "ai",
+        "llm",
+        "gamedev",
+        "programming"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/can-ai-build-a-civilization-without-human-intervention-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/can-ai-build-a-civilization-without-human-intervention-tpecka180-trieska180-10nh",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/can-ai-build-a-civilization-without-human-intervention-tpecka180-180"
+    },
+    {
       "id": "your-github-profile-is-now-a-living-universe-introducing-t180-gi-20261208",
       "title": "Your GitHub Profile Is Now a Living Universe: Introducing T180 GitGalaxy — TPECKA180 (ТРЕСКА180)",
       "summary": "TPECKA180 (ТРЕСКА180) , an independent software developer, introduces T180 GitGalaxy — a free and open-source tool that transforms your GitHub repository history into a living, animated universe. What if your GitHub profile could become something more than a collection of statistics, badges, and contribution graphs?…",
@@ -211,5 +230,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-08T19:03:58.673Z"
+  "checkedAt": "2026-12-12T09:29:25.727Z"
 }
