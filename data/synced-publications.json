@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "living-planet-ai-simulation-is-back-the-road-toward-self-learnin-20261213",
+      "title": "Living Planet AI Simulation Is Back: The Road Toward Self-Learning AI Civilizations — TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer, and today I'm excited to announce that Living Planet AI Simulation is returning to active development. The planet is waking up again. Over the past few weeks, I have also been working on other independent software projects, including Awesome Indie Projects…",
+      "date": "2026-12-13T18:29:06.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "living-planet",
+      "topics": [
+        "ai",
+        "llm",
+        "gamedev",
+        "showdev"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/living-planet-ai-simulation-is-back-the-road-toward-self-learning-ai-civilizations-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/living-planet-ai-simulation-is-back-the-road-toward-self-learning-ai-civilizations-tpecka180-n33",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/living-planet-ai-simulation-is-back-the-road-toward-self-learning-ai-civilizations-tpecka180-180"
+    },
+    {
       "id": "discover-1-000-github-projects-in-a-living-3d-universe-awesome-i-20261213",
       "title": "Discover 1,000+ GitHub Projects in a Living 3D Universe — Awesome Indie Projects by TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer and the creator of Awesome Indie Projects — a free software discovery platform designed to give independent developers greater visibility. What if discovering software could be as exciting as exploring an entire universe? What if a project with zero GitHub…",
@@ -249,5 +268,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-13T15:01:41.024Z"
+  "checkedAt": "2026-12-13T18:48:29.128Z"
 }
