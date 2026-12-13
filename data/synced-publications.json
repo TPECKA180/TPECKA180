@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "discover-1-000-github-projects-in-a-living-3d-universe-awesome-i-20261213",
+      "title": "Discover 1,000+ GitHub Projects in a Living 3D Universe — Awesome Indie Projects by TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer and the creator of Awesome Indie Projects — a free software discovery platform designed to give independent developers greater visibility. What if discovering software could be as exciting as exploring an entire universe? What if a project with zero GitHub…",
+      "date": "2026-12-13T12:35:05.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "awesome-indie-projects",
+      "topics": [
+        "opensource",
+        "github",
+        "webdev",
+        "showdev"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/discover-1-000-github-projects-in-a-living-3d-universe-awesome-indie-projects-by-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/discover-1000-github-projects-in-a-living-3d-universe-awesome-indie-projects-by-tpecka180-ib",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/discover-1-000-github-projects-in-a-living-3d-universe-awesome-indie-projects-by-tpecka180-180"
+    },
+    {
       "id": "can-ai-build-a-civilization-without-human-intervention-20261212",
       "title": "Can AI Build a Civilization Without Human Intervention? — TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer working on an experimental project called Living Planet AI Simulation. Most strategy games give players control over civilizations. We build cities, manage resources, declare wars, negotiate alliances, and decide what happens next. But what if we removed…",
@@ -230,5 +249,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-12T09:29:25.727Z"
+  "checkedAt": "2026-12-13T15:01:41.024Z"
 }
