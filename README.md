@@ -8,7 +8,7 @@
 
 ### Мои проекты
 
-- [Living Planet](https://github.com/TPECKA180/living-planet) — симулятор цивилизаций под управлением ИИ.
+- [Living Planet](https://github.com/TPECKA180/living-planet) — симулятор цивилизаций под управлением ИИ (главный проект пока)
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — защита видеокарты.
 - [Awesome Indie Projects](https://github.com/TPECKA180/awesome-indie-projects) — глобальный список проектов GitHub
 - [T180 GitGalaxy](https://github.com/TPECKA180/T180-GitGalaxy) — крутая космическа ерись в профиль (как у мя сверху) 
