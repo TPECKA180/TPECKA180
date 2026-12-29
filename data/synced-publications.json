@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "developers-are-starting-to-discover-awesome-indie-projects-20261229",
+      "title": "Developers Are Starting to Discover Awesome Indie Projects — TPECKA180 (ТРЕСКА180)",
+      "summary": "I'm TPECKA180 (ТРЕСКА180), an independent developer and the creator of Awesome Indie Projects. Today, I want to share a small but meaningful milestone that makes me genuinely happy. Awesome Indie Projects is now receiving around 2–3 project submissions every day. For an independent project developed without a paid…",
+      "date": "2026-12-29T11:42:24.000Z",
+      "editedAt": null,
+      "language": "en",
+      "project": "awesome-indie-projects",
+      "topics": [
+        "opensource",
+        "github",
+        "sideprojects",
+        "devlog"
+      ],
+      "image": null,
+      "canonicalUrl": "https://tpecka180.hashnode.dev/developers-are-starting-to-discover-awesome-indie-projects-tpecka180-180",
+      "devUrl": "https://dev.to/tpecka180/developers-are-starting-to-discover-awesome-indie-projects-tpecka180-trieska180-58oa",
+      "hashnodeUrl": "https://tpecka180.hashnode.dev/developers-are-starting-to-discover-awesome-indie-projects-tpecka180-180"
+    },
+    {
       "id": "living-planet-ai-simulation-is-back-the-road-toward-self-learnin-20261213",
       "title": "Living Planet AI Simulation Is Back: The Road Toward Self-Learning AI Civilizations — TPECKA180 (ТРЕСКА180)",
       "summary": "I'm TPECKA180 (ТРЕСКА180), an independent software developer, and today I'm excited to announce that Living Planet AI Simulation is returning to active development. The planet is waking up again. Over the past few weeks, I have also been working on other independent software projects, including Awesome Indie Projects…",
@@ -268,5 +287,5 @@
       "hashnodeUrl": "https://tpecka180.hashnode.dev/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-180"
     }
   ],
-  "checkedAt": "2026-12-13T18:48:29.128Z"
+  "checkedAt": "2026-12-29T15:27:28.835Z"
 }
